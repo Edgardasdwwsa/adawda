@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "dropper",
+  "version": "${version}",
+  "name": "Hover Dropper",
+  "description": "Suelta automaticamente los items del inventario en cuanto el cursor los toca.",
+  "authors": ["Tu nombre"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.dropper.HoverDropperClient"]
+  },
+  "mixins": ["dropper.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
